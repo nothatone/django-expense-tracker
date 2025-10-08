@@ -1,0 +1,74 @@
+### Register user
+POST http://127.0.0.1:8000/api/register/
+Content-Type: application/json
+
+{
+  "username": "tester100",
+  "email": "tester@example.com",
+  "password": "abc12345",
+  "first_name": "Tester",
+  "last_name": "One"
+}
+
+### Get all users
+GET http://127.0.0.1:8000/api/users/
+
+### Create Food Category
+POST http://127.0.0.1:8000/api/categories/
+Content-Type: application/json
+
+{
+  "name": "Food"
+}
+
+### Create Travel Category
+POST http://127.0.0.1:8000/api/categories/
+Content-Type: application/json
+
+{
+  "name": "Travel"
+}
+
+### Create Entertainment Category
+POST http://127.0.0.1:8000/api/categories/
+Content-Type: application/json
+
+{
+  "name": "Entertainment"
+}
+
+### Add Food Expense
+POST http://127.0.0.1:8000/api/expenses/
+Content-Type: application/json
+
+{
+  "title": "Lunch",
+  "amount": "350.00",
+  "category": 1,
+  "date": "2025-10-08"
+}
+
+### Add Travel Expense
+POST http://127.0.0.1:8000/api/expenses/
+Content-Type: application/json
+
+{
+  "title": "Flight Ticket",
+  "amount": "3000.00",
+  "category": 2,
+  "date": "2025-10-08"
+}
+
+### Add Entertainment Expense
+POST http://127.0.0.1:8000/api/expenses/
+Content-Type: application/json
+
+{
+  "title": "Movie Night",
+  "amount": "800.00",
+  "category": 3,
+  "date": "2025-10-08"
+}
+
+### Expense Summary
+GET http://127.0.0.1:8000/api/expenses/summary/
